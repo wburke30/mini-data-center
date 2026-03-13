@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenvs
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local DB/dev artifacts
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/

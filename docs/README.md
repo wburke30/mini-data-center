@@ -1,20 +1,19 @@
-# Mini Datacenter Platform
+# Mini Datacenter Platform Docs
 
-This repository contains the complete architecture, operational policies,
-and engineering specifications for a privately operated micro‑datacenter hosting platform.
+Core references:
 
-The system is designed to provide:
+- `IMPLEMENTATION_MASTER_PLAN.md` (authoritative build/phase guide)
+- `ARCHITECTURE.md` / `ARCHITECTURE_OVERVIEW.md`
+- `NODE_AGENT_API_SPEC.md`
+- `SUPERVISOR_DATABASE_SCHEMA.md`
+- `OPERATIONS.md`
+- `DEVELOPER_BOOTSTRAP.md`
+- `PRODUCTION_READINESS_CHECKLIST.md`
 
-- near zero downtime
-- modular hardware replacement
-- centralized orchestration
-- internal-only administration
-- strong backup discipline
-- reliable monitoring and alerting
-- predictable scaling
+Current architecture planes:
 
-The architecture is separated into three planes:
+- **Control Plane**: Supervisor orchestration and metadata
+- **Compute Plane**: Node Agents executing node-local actions
+- **Backup Plane**: NAS as backup target
 
-Control Plane – Supervisor orchestration
-Data Plane – Web nodes hosting workloads
-Edge Plane – DNS and internet routing
+See root `README.md` for local run instructions.
